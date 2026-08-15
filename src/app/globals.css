@@ -63,20 +63,20 @@
 }
 
 :root {
-  /* Brand palette: neo-brutalist — ivory canvas, deep forest-green ink,
-     warm gold primary accent, rust/terracotta used sparingly as the
-     "alarm" pop (new listings, price emphasis). Named vars kept as
-     navy/cream/gold/etc. so the rest of the app (which references these
-     brand-color utility classes directly) repaints without touching
-     every component. */
-  --navy: #1b3428;
-  --navy-light: #2f5445;
-  --charcoal: #33352f;
-  --cream: #f6f1e4;
-  --beige: #e9dfc4;
-  --gold: #c8963c;
-  --gold-light: #e0b568;
-  --gold-dark: #8a5f1f;
+  /* Brand palette: neo-brutalist — "Zenith Sky": ivory canvas, deep
+     indigo-navy ink, warm gold primary accent, rust/terracotta used
+     sparingly as the "alarm" pop (new listings, price emphasis). Named
+     vars kept as navy/cream/gold/etc. so the rest of the app (which
+     references these brand-color utility classes directly) repaints
+     without touching every component. */
+  --navy: #16213e;
+  --navy-light: #2a3a63;
+  --charcoal: #2b2e3a;
+  --cream: #f6f4ee;
+  --beige: #e5e1d2;
+  --gold: #c9973f;
+  --gold-light: #dfb46c;
+  --gold-dark: #8a6423;
   /* Darker bronze for text on light backgrounds — meets WCAG AA (4.5:1) on cream/white */
   --gold-ink: #6b4a12;
   --signal: #c1440e;
@@ -92,9 +92,9 @@
   --primary-foreground: var(--cream);
   --secondary: var(--beige);
   --secondary-foreground: var(--navy);
-  --muted: #efe8d4;
-  --muted-foreground: #57534a;
-  --accent: #f0e6c8;
+  --muted: #ece9df;
+  --muted-foreground: #55585f;
+  --accent: #f0e8d0;
   --accent-foreground: var(--navy);
   --destructive: #b3261e;
   --border: var(--navy);
@@ -103,7 +103,7 @@
   --chart-1: var(--gold);
   --chart-2: var(--navy-light);
   --chart-3: var(--signal);
-  --chart-4: #57534a;
+  --chart-4: #55585f;
   --chart-5: var(--gold-light);
   --radius: 0px;
   --sidebar: var(--cream);
@@ -128,10 +128,10 @@
   --popover-foreground: var(--cream);
   --primary: var(--gold);
   --primary-foreground: var(--navy);
-  --secondary: #24291f;
+  --secondary: #1c2438;
   --secondary-foreground: var(--cream);
-  --muted: #1e2119;
-  --muted-foreground: #b3ada0;
+  --muted: #171d2c;
+  --muted-foreground: #a8acb8;
   --accent: #2c2818;
   --accent-foreground: var(--cream);
   --destructive: #ff6b4a;
@@ -141,13 +141,13 @@
   --chart-1: var(--gold-light);
   --chart-2: var(--beige);
   --chart-3: var(--signal);
-  --chart-4: #b3ada0;
+  --chart-4: #a8acb8;
   --chart-5: var(--gold-light);
   --sidebar: var(--navy);
   --sidebar-foreground: var(--cream);
   --sidebar-primary: var(--gold);
   --sidebar-primary-foreground: var(--navy);
-  --sidebar-accent: #24291f;
+  --sidebar-accent: #1c2438;
   --sidebar-accent-foreground: var(--cream);
   --sidebar-border: rgba(245, 243, 238, 0.2);
   --sidebar-ring: var(--gold-light);

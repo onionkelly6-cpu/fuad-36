@@ -25,7 +25,7 @@ export async function generateMetadata({
   if (!agent) return {};
   return {
     title: agent.name,
-    description: `${agent.title} at Chesterfield Homes. ${agent.bio}`,
+    description: `${agent.title} at Zenith Home Hub. ${agent.bio}`,
   };
 }
 

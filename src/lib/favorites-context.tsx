@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useSyncExternalStore, type ReactNode } from "react";
 
-const STORAGE_KEY = "chesterfield-homes:favorites";
+const STORAGE_KEY = "zenith-home-hub:favorites";
 const emptySnapshot: string[] = [];
 const listeners = new Set<() => void>();
 

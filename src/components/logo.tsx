@@ -6,7 +6,7 @@ export function Logo({ className, dark }: { className?: string; dark?: boolean }
     <Link
       href="/"
       className={cn("inline-flex items-center gap-2.5 group", className)}
-      aria-label="Chesterfield Homes home"
+      aria-label="Zenith Home Hub home"
     >
       <span
         className={cn(
@@ -14,7 +14,7 @@ export function Logo({ className, dark }: { className?: string; dark?: boolean }
           dark ? "bg-cream text-navy" : "bg-navy text-cream"
         )}
       >
-        C
+        Z
       </span>
       <span
         className={cn(
@@ -22,14 +22,14 @@ export function Logo({ className, dark }: { className?: string; dark?: boolean }
           dark ? "text-cream" : "text-navy"
         )}
       >
-        Chesterfield
+        Zenith
         <span
           className={cn(
             "block text-[0.6rem] font-sans font-medium tracking-[0.25em] uppercase mt-0.5",
             dark ? "text-gold" : "text-gold-ink"
           )}
         >
-          Homes
+          Home Hub
         </span>
       </span>
     </Link>

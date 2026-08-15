@@ -21,7 +21,7 @@ export function InvestTeaser() {
               Own a share, collect the dividends
             </h2>
             <p className="mt-3 text-muted-foreground">
-              Fund a share of income-producing real estate alongside Chesterfield Homes. Collect
+              Fund a share of income-producing real estate alongside Zenith Home Hub. Collect
               dividends from rental income, then share in the profit when the property sells.
             </p>
           </div>

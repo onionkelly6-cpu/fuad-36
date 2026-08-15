@@ -11,8 +11,8 @@ export function OgImageContent() {
         flexDirection: "column",
         justifyContent: "center",
         padding: "80px 96px",
-        background: "#1b3428",
-        color: "#f6f1e4",
+        background: "#16213e",
+        color: "#f6f4ee",
         fontFamily: "sans-serif",
       }}
     >
@@ -30,27 +30,27 @@ export function OgImageContent() {
             justifyContent: "center",
             width: 64,
             height: 64,
-            border: "3px solid #f6f1e4",
-            background: "#f6f1e4",
-            color: "#1b3428",
+            border: "3px solid #f6f4ee",
+            background: "#f6f4ee",
+            color: "#16213e",
             fontSize: 34,
             fontWeight: 700,
           }}
         >
-          C
+          Z
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <span style={{ fontSize: 30, fontWeight: 700, lineHeight: 1 }}>Chesterfield</span>
+          <span style={{ fontSize: 30, fontWeight: 700, lineHeight: 1 }}>Zenith</span>
           <span
             style={{
               fontSize: 14,
               fontWeight: 700,
               letterSpacing: 6,
-              color: "#e0b568",
+              color: "#dfb46c",
               marginTop: 4,
             }}
           >
-            HOMES
+            HOME HUB
           </span>
         </div>
       </div>
@@ -72,7 +72,7 @@ export function OgImageContent() {
         Trusted Guidance
       </div>
 
-      <div style={{ display: "flex", fontSize: 24, color: "#b3ada0", marginTop: 32 }}>
+      <div style={{ display: "flex", fontSize: 24, color: "#a8acb8", marginTop: 32 }}>
         Curated listings and award-winning agents
       </div>
     </div>

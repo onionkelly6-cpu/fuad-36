@@ -650,6 +650,30 @@ export const properties: Property[] = [
     isNew: false,
     createdAt: "2025-09-30",
   },
+  {
+    id: "p28",
+    slug: "belgravia-townhouse-london",
+    title: "Belgravia Stucco-Fronted Townhouse",
+    type: "house",
+    status: "for-sale",
+    price: 1630000,
+    address: { street: "18 Eaton Terrace", neighborhood: "Belgravia", city: "London", state: "England", zip: "SW1W 8UY" },
+    coordinates: { lat: 51.4949, lng: -0.1548 },
+    beds: 4,
+    baths: 3,
+    sqft: 2850,
+    lotSizeSqft: 1200,
+    yearBuilt: 1840,
+    description:
+      "A beautifully preserved Grade II-listed townhouse on one of Belgravia's quietest garden squares, with the white stucco facade the neighborhood is known for. Inside, high ceilings and tall sash windows carry through four floors, with a south-facing terrace off the kitchen and private access to the residents' garden across the street.",
+    highlights: ["Grade II-listed period facade", "Private garden square access", "Four floors of period detail"],
+    amenities: ["High Ceilings", "Fireplace", "Home Office", "Wine Cellar", "Security System"],
+    images: [ext[6], intr[5], intr[0], intr[9]],
+    agentId: "a1",
+    featured: true,
+    isNew: true,
+    createdAt: "2026-08-10",
+  },
 ];
 
 export function getProperties(): Property[] {

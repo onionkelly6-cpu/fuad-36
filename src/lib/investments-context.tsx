@@ -3,7 +3,7 @@
 import { createContext, useContext, useSyncExternalStore, type ReactNode } from "react";
 import type { InvestmentPledge } from "@/lib/types";
 
-const STORAGE_KEY = "chesterfield-homes:investment-pledges";
+const STORAGE_KEY = "zenith-home-hub:investment-pledges";
 const emptySnapshot: InvestmentPledge[] = [];
 const listeners = new Set<() => void>();
 

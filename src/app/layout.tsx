@@ -31,11 +31,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Chesterfield Homes | Distinctive Homes, Trusted Guidance",
-    template: "%s | Chesterfield Homes",
+    default: "Zenith Home Hub | Distinctive Homes, Trusted Guidance",
+    template: "%s | Zenith Home Hub",
   },
   description:
-    "Chesterfield Homes connects discerning buyers and sellers with distinctive properties across the region. Browse curated listings, work with award-winning agents, and find your next home.",
+    "Zenith Home Hub connects discerning buyers and sellers with distinctive properties across the region. Browse curated listings, work with award-winning agents, and find your next home.",
   keywords: [
     "real estate",
     "homes for sale",
@@ -46,18 +46,18 @@ export const metadata: Metadata = {
     "property dividends",
   ],
   openGraph: {
-    title: "Chesterfield Homes | Distinctive Homes, Trusted Guidance",
+    title: "Zenith Home Hub | Distinctive Homes, Trusted Guidance",
     description:
-      "Curated listings and award-winning agents. Find your next home with Chesterfield Homes.",
+      "Curated listings and award-winning agents. Find your next home with Zenith Home Hub.",
     url: siteUrl,
-    siteName: "Chesterfield Homes",
+    siteName: "Zenith Home Hub",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Chesterfield Homes | Distinctive Homes, Trusted Guidance",
+    title: "Zenith Home Hub | Distinctive Homes, Trusted Guidance",
     description:
-      "Curated listings and award-winning agents. Find your next home with Chesterfield Homes.",
+      "Curated listings and award-winning agents. Find your next home with Zenith Home Hub.",
   },
 };
 
@@ -71,7 +71,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "@id": `${siteUrl}/#organization`,
-    name: "Chesterfield Homes",
+    name: "Zenith Home Hub",
     url: siteUrl,
     email: office.email,
     telephone: office.phone,

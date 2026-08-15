@@ -10,10 +10,10 @@ export interface Office {
 export const offices: Office[] = [
   {
     id: "crosby",
-    name: "Chesterfield Homes (HQ)",
+    name: "Zenith Home Hub (HQ)",
     address: "14 3rd ST, Crosby, MN 56441",
-    email: "info@chester-field-homes.com",
-    phone: "+1 (858) 212-5148",
+    email: "info@zenithhomehub.com",
+    phone: "+1 (864) 362-6665",
     hours: [
       { days: "Monday to Friday", time: "8:30 AM to 6:00 PM" },
       { days: "Saturday", time: "9:00 AM to 4:00 PM" },

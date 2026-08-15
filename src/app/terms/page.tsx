@@ -4,7 +4,7 @@ import { offices } from "@/lib/data/offices";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms that govern your use of the Chesterfield Homes website.",
+  description: "The terms that govern your use of the Zenith Home Hub website.",
 };
 
 export default function TermsPage() {
@@ -49,7 +49,7 @@ export default function TermsPage() {
 
       <LegalSection title="Intellectual Property">
         <p>
-          The text, photos, and design on this site belong to Chesterfield Homes or our
+          The text, photos, and design on this site belong to Zenith Home Hub or our
           licensors and may not be copied or reused without permission, other than for personal,
           non-commercial reference (for example, saving a listing to look at later).
         </p>
@@ -66,7 +66,7 @@ export default function TermsPage() {
       <LegalSection title="No Warranty; Limitation of Liability">
         <p>
           This site is provided &quot;as is&quot; without warranties of any kind. To the extent
-          permitted by law, Chesterfield Homes is not liable for any damages arising from your
+          permitted by law, Zenith Home Hub is not liable for any damages arising from your
           use of, or inability to use, this site or the information on it.
         </p>
       </LegalSection>

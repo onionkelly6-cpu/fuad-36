@@ -9,7 +9,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Chesterfield Homes. Visit our Crosby office, or send a message and an agent will follow up shortly.",
+    "Get in touch with Zenith Home Hub. Visit our Crosby office, or send a message and an agent will follow up shortly.",
 };
 
 export default function ContactPage() {
@@ -58,11 +58,11 @@ export default function ContactPage() {
                     <span className="text-xs text-muted-foreground">(Main)</span>
                   </a>
                   <a
-                    href="tel:+12133975692"
+                    href="tel:+18643626665"
                     className="flex items-center gap-2.5 hover:text-gold"
                   >
                     <Phone className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
-                    +1 (213) 397-5692
+                    +1 (864) 362-6665
                     <span className="text-xs text-muted-foreground">(Investments)</span>
                   </a>
                 </div>

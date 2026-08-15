@@ -3,7 +3,7 @@ import { LegalLayout, LegalSection } from "@/components/legal/legal-layout";
 
 export const metadata: Metadata = {
   title: "Fair Housing Statement",
-  description: "Chesterfield Homes' commitment to equal housing opportunity and fair housing law.",
+  description: "Zenith Home Hub's commitment to equal housing opportunity and fair housing law.",
 };
 
 export default function FairHousingPage() {
@@ -11,7 +11,7 @@ export default function FairHousingPage() {
     <LegalLayout title="Fair Housing Statement" updated="July 20, 2026">
       <LegalSection title="Our Commitment">
         <p>
-          Chesterfield Homes is committed to compliance with all federal, state, and local fair
+          Zenith Home Hub is committed to compliance with all federal, state, and local fair
           housing laws. We do not discriminate on the basis of race, color, religion, sex,
           disability, familial status, national origin, or any other characteristic protected by
           applicable law.

@@ -36,7 +36,7 @@ export function ContactHero() {
         <div className="absolute inset-0 overflow-hidden">
           <Image
             src={contactHeroImage}
-            alt="A bright, welcoming Chesterfield Homes interior"
+            alt="A bright, welcoming Zenith Home Hub interior"
             fill
             priority
             sizes="100vw"

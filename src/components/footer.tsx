@@ -42,7 +42,7 @@ export function Footer() {
           <div>
             <Logo dark />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-cream/70">
-              Distinctive homes and trusted guidance since 2011. Chesterfield Homes pairs
+              Distinctive homes and trusted guidance since 2011. Zenith Home Hub pairs
               deep local knowledge with a genuinely patient approach to buying and selling.
             </p>
             <div className="mt-6 flex gap-3">
@@ -112,7 +112,7 @@ export function Footer() {
         <Separator className="my-10 bg-cream/10" />
 
         <div className="flex flex-col items-center justify-between gap-4 text-xs text-cream/50 sm:flex-row">
-          <p>&copy; {new Date().getFullYear()} Chesterfield Homes. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Zenith Home Hub. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-cream/80">
               Privacy Policy

@@ -7,7 +7,7 @@ export const testimonials: Testimonial[] = [
     name: "Sophia Marlowe",
     role: "Bought in Old Harbor",
     quote:
-      "Chesterfield Homes found us a waterfront home we didn't think was possible on our timeline. Isabella negotiated like it was her own money on the line, and it showed in the final number.",
+      "Zenith Home Hub found us a waterfront home we didn't think was possible on our timeline. Isabella negotiated like it was her own money on the line, and it showed in the final number.",
     avatar: testimonialAvatars[0],
     rating: 5,
   },

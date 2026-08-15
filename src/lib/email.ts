@@ -7,7 +7,7 @@ export async function sendNotificationEmail(params: {
 }) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL;
-  const from = process.env.CONTACT_FROM_EMAIL ?? "Chesterfield Homes <onboarding@resend.dev>";
+  const from = process.env.CONTACT_FROM_EMAIL ?? "Zenith Home Hub <onboarding@resend.dev>";
 
   if (!apiKey || !to) {
     throw new Error(
