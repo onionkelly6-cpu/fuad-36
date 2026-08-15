@@ -1,0 +1,206 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-space-grotesk);
+
+  /* Brand palette */
+  --color-navy: var(--navy);
+  --color-navy-light: var(--navy-light);
+  --color-charcoal: var(--charcoal);
+  --color-cream: var(--cream);
+  --color-beige: var(--beige);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-ink: var(--gold-ink);
+  --color-signal: var(--signal);
+  --color-signal-ink: var(--signal-ink);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+  --radius-2xl: var(--radius);
+  --radius-3xl: var(--radius);
+  --radius-4xl: var(--radius);
+}
+
+:root {
+  /* Brand palette: neo-brutalist — ivory canvas, deep forest-green ink,
+     warm gold primary accent, rust/terracotta used sparingly as the
+     "alarm" pop (new listings, price emphasis). Named vars kept as
+     navy/cream/gold/etc. so the rest of the app (which references these
+     brand-color utility classes directly) repaints without touching
+     every component. */
+  --navy: #1b3428;
+  --navy-light: #2f5445;
+  --charcoal: #33352f;
+  --cream: #f6f1e4;
+  --beige: #e9dfc4;
+  --gold: #c8963c;
+  --gold-light: #e0b568;
+  --gold-dark: #8a5f1f;
+  /* Darker bronze for text on light backgrounds — meets WCAG AA (4.5:1) on cream/white */
+  --gold-ink: #6b4a12;
+  --signal: #c1440e;
+  --signal-ink: #8a3009;
+
+  --background: var(--cream);
+  --foreground: var(--navy);
+  --card: #ffffff;
+  --card-foreground: var(--navy);
+  --popover: #ffffff;
+  --popover-foreground: var(--navy);
+  --primary: var(--navy);
+  --primary-foreground: var(--cream);
+  --secondary: var(--beige);
+  --secondary-foreground: var(--navy);
+  --muted: #efe8d4;
+  --muted-foreground: #57534a;
+  --accent: #f0e6c8;
+  --accent-foreground: var(--navy);
+  --destructive: #b3261e;
+  --border: var(--navy);
+  --input: var(--navy);
+  --ring: var(--gold);
+  --chart-1: var(--gold);
+  --chart-2: var(--navy-light);
+  --chart-3: var(--signal);
+  --chart-4: #57534a;
+  --chart-5: var(--gold-light);
+  --radius: 0px;
+  --sidebar: var(--cream);
+  --sidebar-foreground: var(--navy);
+  --sidebar-primary: var(--navy);
+  --sidebar-primary-foreground: var(--cream);
+  --sidebar-accent: var(--beige);
+  --sidebar-accent-foreground: var(--navy);
+  --sidebar-border: var(--navy);
+  --sidebar-ring: var(--gold);
+
+  /* Hard offset "brutal" shadow — no blur, solid ink shadow */
+  --shadow-brutal-color: var(--navy);
+}
+
+.dark {
+  --background: var(--navy);
+  --foreground: var(--cream);
+  --card: var(--navy-light);
+  --card-foreground: var(--cream);
+  --popover: var(--navy-light);
+  --popover-foreground: var(--cream);
+  --primary: var(--gold);
+  --primary-foreground: var(--navy);
+  --secondary: #24291f;
+  --secondary-foreground: var(--cream);
+  --muted: #1e2119;
+  --muted-foreground: #b3ada0;
+  --accent: #2c2818;
+  --accent-foreground: var(--cream);
+  --destructive: #ff6b4a;
+  --border: rgba(245, 243, 238, 0.2);
+  --input: rgba(245, 243, 238, 0.24);
+  --ring: var(--gold-light);
+  --chart-1: var(--gold-light);
+  --chart-2: var(--beige);
+  --chart-3: var(--signal);
+  --chart-4: #b3ada0;
+  --chart-5: var(--gold-light);
+  --sidebar: var(--navy);
+  --sidebar-foreground: var(--cream);
+  --sidebar-primary: var(--gold);
+  --sidebar-primary-foreground: var(--navy);
+  --sidebar-accent: #24291f;
+  --sidebar-accent-foreground: var(--cream);
+  --sidebar-border: rgba(245, 243, 238, 0.2);
+  --sidebar-ring: var(--gold-light);
+  --shadow-brutal-color: var(--cream);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-10;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Neo-brutalist hard shadows: flat, no blur, offset in one direction.
+     Pair with .brutal-hover for the classic "lift on hover, press on click" feel. */
+  .shadow-brutal-sm {
+    box-shadow: 3px 3px 0 0 var(--shadow-brutal-color);
+  }
+  .shadow-brutal {
+    box-shadow: 6px 6px 0 0 var(--shadow-brutal-color);
+  }
+  .shadow-brutal-lg {
+    box-shadow: 10px 10px 0 0 var(--shadow-brutal-color);
+  }
+  .brutal-hover {
+    transition: transform 150ms ease, box-shadow 150ms ease;
+  }
+  .brutal-hover:hover {
+    transform: translate(-2px, -2px);
+  }
+  .brutal-hover:active {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0 0 var(--shadow-brutal-color);
+  }
+}
