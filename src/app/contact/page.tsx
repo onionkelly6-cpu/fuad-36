@@ -55,6 +55,15 @@ export default function ContactPage() {
                   >
                     <Phone className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
                     {office.phone}
+                    <span className="text-xs text-muted-foreground">(Main)</span>
+                  </a>
+                  <a
+                    href="tel:+12133975692"
+                    className="flex items-center gap-2.5 hover:text-gold"
+                  >
+                    <Phone className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
+                    +1 (213) 397-5692
+                    <span className="text-xs text-muted-foreground">(Investments)</span>
                   </a>
                 </div>
 
