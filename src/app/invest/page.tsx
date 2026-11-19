@@ -11,7 +11,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Invest",
   description:
-    "Invest alongside Zenith Home Hub in income-producing real estate. Browse open offerings, see projected dividends and total return, and submit an investment request.",
+    "Invest alongside Home Heaven in income-producing real estate. Browse open offerings, see projected dividends and total return, and submit an investment request.",
 };
 
 const sortedOpportunities = [...investmentOpportunities].sort((a, b) => {
@@ -77,7 +77,7 @@ export default function InvestPage() {
             Own a share of income-producing real estate
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            Zenith Home Hub sources, underwrites, and manages each offering below. Investors
+            Home Heaven sources, underwrites, and manages each offering below. Investors
             fund the acquisition or build-out, collect dividends from rental income along the
             way, and share in the profit when the property sells.
           </p>
@@ -150,11 +150,11 @@ export default function InvestPage() {
               </Link>
             </Button>
             <a
-              href="tel:+18643626665"
+              href="tel:+18703601034"
               className="flex items-center gap-2.5 text-sm font-medium text-navy hover:text-gold-ink"
             >
               <Phone className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
-              Or call the investments line: +1 (864) 362-6665
+              Or call the investments line: +1 (870) 360-1034
             </a>
           </div>
         </div>

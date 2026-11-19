@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Mail, MapPinned, Phone } from "lucide-react";
+import { MapPinned, Phone } from "lucide-react";
 import { contactHeroImage } from "@/lib/data/images";
 import { offices } from "@/lib/data/offices";
 
@@ -14,12 +14,6 @@ const quickContacts = [
     label: "Call Us",
     value: primaryOffice.phone,
     href: `tel:${primaryOffice.phone.replace(/[^\d+]/g, "")}`,
-  },
-  {
-    icon: Mail,
-    label: "Email Us",
-    value: primaryOffice.email,
-    href: `mailto:${primaryOffice.email}`,
   },
   {
     icon: MapPinned,
@@ -36,7 +30,7 @@ export function ContactHero() {
         <div className="absolute inset-0 overflow-hidden">
           <Image
             src={contactHeroImage}
-            alt="A bright, welcoming Zenith Home Hub interior"
+            alt="A bright, welcoming Home Heaven interior"
             fill
             priority
             sizes="100vw"
@@ -75,7 +69,7 @@ export function ContactHero() {
       </section>
 
       <div className="container-site relative z-20 mt-6 sm:-mt-16">
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {quickContacts.map(({ icon: Icon, label, value, href }, i) => (
             <motion.a
               key={label}

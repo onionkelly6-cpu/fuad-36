@@ -50,7 +50,6 @@ export interface Agent {
   name: string;
   title: string;
   photo: string;
-  email: string;
   bio: string;
   specialties: string[];
   yearsExperience: number;

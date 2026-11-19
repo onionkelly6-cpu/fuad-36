@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { Separator } from "@/components/ui/separator";
@@ -42,7 +42,7 @@ export function Footer() {
           <div>
             <Logo dark />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-cream/70">
-              Distinctive homes and trusted guidance since 2011. Zenith Home Hub pairs
+              Distinctive homes and trusted guidance since 2011. Home Heaven pairs
               deep local knowledge with a genuinely patient approach to buying and selling.
             </p>
             <div className="mt-6 flex gap-3">
@@ -94,12 +94,6 @@ export function Footer() {
                 {office.address}
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
-                <a href={`mailto:${office.email}`} className="hover:text-cream">
-                  {office.email}
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
                 <a href={`tel:${office.phone.replace(/[^\d+]/g, "")}`} className="hover:text-cream">
                   {office.phone}
@@ -112,7 +106,7 @@ export function Footer() {
         <Separator className="my-10 bg-cream/10" />
 
         <div className="flex flex-col items-center justify-between gap-4 text-xs text-cream/50 sm:flex-row">
-          <p>&copy; {new Date().getFullYear()} Zenith Home Hub. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Home Heaven. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-cream/80">
               Privacy Policy

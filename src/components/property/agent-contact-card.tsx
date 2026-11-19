@@ -3,8 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { CalendarCheck, Mail, Star } from "lucide-react";
+import { CalendarCheck, Phone, Star } from "lucide-react";
 import type { Agent } from "@/lib/types";
+import { offices } from "@/lib/data/offices";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { InquiryForm } from "@/components/inquiry-form";
@@ -31,9 +32,12 @@ export function AgentContactCard({ agent, propertyTitle }: { agent: Agent; prope
       </div>
 
       <div className="mt-5 flex flex-col gap-2.5 border-t border-border pt-5">
-        <a href={`mailto:${agent.email}`} className="flex items-center gap-2.5 text-sm text-foreground hover:text-gold">
-          <Mail className="h-4 w-4 text-gold" strokeWidth={1.75} />
-          {agent.email}
+        <a
+          href={`tel:${offices[0].phone.replace(/[^\d+]/g, "")}`}
+          className="flex items-center gap-2.5 text-sm text-foreground hover:text-gold"
+        >
+          <Phone className="h-4 w-4 text-gold" strokeWidth={1.75} />
+          {offices[0].phone}
         </a>
       </div>
 

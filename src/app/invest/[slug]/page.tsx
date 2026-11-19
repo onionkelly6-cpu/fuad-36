@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import {
   CalendarClock,
   ChevronRight,
-  Mail,
+  Phone,
   PiggyBank,
   Repeat,
   ShieldCheck,
@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { getInvestmentBySlug, getSimilarInvestments, investmentOpportunities } from "@/lib/data/investments";
 import { getAgentById } from "@/lib/data/agents";
+import { offices } from "@/lib/data/offices";
 import { formatCurrency } from "@/lib/format";
 import { minInvestmentAmount, fundingProgressPct } from "@/lib/investment-math";
 import { ImageGallery } from "@/components/property/image-gallery";
@@ -194,11 +195,11 @@ export default async function InvestmentDetailPage({
                   </div>
                 </div>
                 <a
-                  href={`mailto:${sponsor.email}`}
+                  href={`tel:${offices[0].phone.replace(/[^\d+]/g, "")}`}
                   className="mt-5 flex items-center gap-2.5 border-t border-border pt-5 text-sm text-foreground hover:text-gold"
                 >
-                  <Mail className="h-4 w-4 text-gold" strokeWidth={1.75} />
-                  {sponsor.email}
+                  <Phone className="h-4 w-4 text-gold" strokeWidth={1.75} />
+                  {offices[0].phone}
                 </a>
               </div>
             )}

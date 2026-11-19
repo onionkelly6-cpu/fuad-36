@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Award, ChevronRight, Globe2, Mail, MapPin, Star } from "lucide-react";
+import { Award, ChevronRight, Globe2, MapPin, Phone, Star } from "lucide-react";
 import { agents, getAgentBySlug, getReviewsForAgent } from "@/lib/data/agents";
+import { offices } from "@/lib/data/offices";
 import { getPropertiesByAgent } from "@/lib/data/properties";
 import { PropertyCard } from "@/components/property-card";
 import { AgentContactDialog } from "@/components/agent-contact-dialog";
@@ -25,7 +26,7 @@ export async function generateMetadata({
   if (!agent) return {};
   return {
     title: agent.name,
-    description: `${agent.title} at Zenith Home Hub. ${agent.bio}`,
+    description: `${agent.title} at Home Heaven. ${agent.bio}`,
   };
 }
 
@@ -49,7 +50,6 @@ export default async function AgentProfilePage({
     jobTitle: agent.title,
     url: `${siteUrl}/agents/${agent.slug}`,
     image: `${siteUrl}${agent.photo}`,
-    email: agent.email,
     worksFor: { "@id": `${siteUrl}/#organization` },
     knowsLanguage: agent.languages,
     aggregateRating:
@@ -95,9 +95,9 @@ export default async function AgentProfilePage({
                 </div>
 
                 <div className="mt-5 flex flex-col gap-2.5 border-t border-border pt-5">
-                  <a href={`mailto:${agent.email}`} className="flex items-center gap-2.5 text-sm text-foreground hover:text-gold">
-                    <Mail className="h-4 w-4 text-gold" strokeWidth={1.75} />
-                    {agent.email}
+                  <a href={`tel:${offices[0].phone.replace(/[^\d+]/g, "")}`} className="flex items-center gap-2.5 text-sm text-foreground hover:text-gold">
+                    <Phone className="h-4 w-4 text-gold" strokeWidth={1.75} />
+                    {offices[0].phone}
                   </a>
                 </div>
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
+import { Clock, MapPin, Navigation, Phone } from "lucide-react";
 import { offices } from "@/lib/data/offices";
 import { InquiryForm } from "@/components/inquiry-form";
 import { ContactHero } from "@/components/contact/contact-hero";
@@ -9,7 +9,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Zenith Home Hub. Visit our Crosby office, or send a message and an agent will follow up shortly.",
+    "Get in touch with Home Heaven. Visit our Long Beach office, or send a message and an agent will follow up shortly.",
 };
 
 export default function ContactPage() {
@@ -45,10 +45,6 @@ export default function ContactPage() {
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
                     {office.address}
                   </a>
-                  <a href={`mailto:${office.email}`} className="flex items-center gap-2.5 hover:text-gold">
-                    <Mail className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
-                    {office.email}
-                  </a>
                   <a
                     href={`tel:${office.phone.replace(/[^\d+]/g, "")}`}
                     className="flex items-center gap-2.5 hover:text-gold"
@@ -58,11 +54,11 @@ export default function ContactPage() {
                     <span className="text-xs text-muted-foreground">(Main)</span>
                   </a>
                   <a
-                    href="tel:+18643626665"
+                    href="tel:+18703601034"
                     className="flex items-center gap-2.5 hover:text-gold"
                   >
                     <Phone className="h-4 w-4 shrink-0 text-gold" strokeWidth={1.75} />
-                    +1 (864) 362-6665
+                    +1 (870) 360-1034
                     <span className="text-xs text-muted-foreground">(Investments)</span>
                   </a>
                 </div>

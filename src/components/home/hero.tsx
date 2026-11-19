@@ -36,7 +36,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
             className="mt-6 max-w-lg text-balance text-base leading-relaxed text-cream/80 sm:text-lg"
           >
-            Zenith Home Hub pairs curated listings with agents who actually pick up the
+            Home Heaven pairs curated listings with agents who actually pick up the
             phone. Search houses, condos, and land across the region in one place.
           </motion.p>
         </div>

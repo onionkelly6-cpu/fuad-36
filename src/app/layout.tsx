@@ -31,11 +31,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Zenith Home Hub | Distinctive Homes, Trusted Guidance",
-    template: "%s | Zenith Home Hub",
+    default: "Home Heaven | Distinctive Homes, Trusted Guidance",
+    template: "%s | Home Heaven",
   },
   description:
-    "Zenith Home Hub connects discerning buyers and sellers with distinctive properties across the region. Browse curated listings, work with award-winning agents, and find your next home.",
+    "Home Heaven connects discerning buyers and sellers with distinctive properties across the region. Browse curated listings, work with award-winning agents, and find your next home.",
   keywords: [
     "real estate",
     "homes for sale",
@@ -46,18 +46,18 @@ export const metadata: Metadata = {
     "property dividends",
   ],
   openGraph: {
-    title: "Zenith Home Hub | Distinctive Homes, Trusted Guidance",
+    title: "Home Heaven | Distinctive Homes, Trusted Guidance",
     description:
-      "Curated listings and award-winning agents. Find your next home with Zenith Home Hub.",
+      "Curated listings and award-winning agents. Find your next home with Home Heaven.",
     url: siteUrl,
-    siteName: "Zenith Home Hub",
+    siteName: "Home Heaven",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zenith Home Hub | Distinctive Homes, Trusted Guidance",
+    title: "Home Heaven | Distinctive Homes, Trusted Guidance",
     description:
-      "Curated listings and award-winning agents. Find your next home with Zenith Home Hub.",
+      "Curated listings and award-winning agents. Find your next home with Home Heaven.",
   },
 };
 
@@ -71,16 +71,14 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "@id": `${siteUrl}/#organization`,
-    name: "Zenith Home Hub",
+    name: "Home Heaven",
     url: siteUrl,
-    email: office.email,
     telephone: office.phone,
     address: {
       "@type": "PostalAddress",
-      streetAddress: office.address.split(",")[0],
-      addressLocality: "Crosby",
-      addressRegion: "MN",
-      postalCode: "56441",
+      addressLocality: "Long Beach",
+      addressRegion: "CA",
+      postalCode: "90807",
       addressCountry: "US",
     },
   };

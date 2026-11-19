@@ -4,7 +4,7 @@ import { offices } from "@/lib/data/offices";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms that govern your use of the Zenith Home Hub website.",
+  description: "The terms that govern your use of the Home Heaven website.",
 };
 
 export default function TermsPage() {
@@ -49,7 +49,7 @@ export default function TermsPage() {
 
       <LegalSection title="Intellectual Property">
         <p>
-          The text, photos, and design on this site belong to Zenith Home Hub or our
+          The text, photos, and design on this site belong to Home Heaven or our
           licensors and may not be copied or reused without permission, other than for personal,
           non-commercial reference (for example, saving a listing to look at later).
         </p>
@@ -66,21 +66,21 @@ export default function TermsPage() {
       <LegalSection title="No Warranty; Limitation of Liability">
         <p>
           This site is provided &quot;as is&quot; without warranties of any kind. To the extent
-          permitted by law, Zenith Home Hub is not liable for any damages arising from your
+          permitted by law, Home Heaven is not liable for any damages arising from your
           use of, or inability to use, this site or the information on it.
         </p>
       </LegalSection>
 
       <LegalSection title="Governing Law">
-        <p>These terms are governed by the laws of the State of Minnesota, without regard to its conflict-of-law rules.</p>
+        <p>These terms are governed by the laws of the State of California, without regard to its conflict-of-law rules.</p>
       </LegalSection>
 
       <LegalSection title="Contact Us">
         <p>
           {office.address}
           <br />
-          <a href={`mailto:${office.email}`} className="text-gold-ink underline hover:text-gold">
-            {office.email}
+          <a href={`tel:${office.phone.replace(/[^\d+]/g, "")}`} className="text-gold-ink underline hover:text-gold">
+            {office.phone}
           </a>
         </p>
       </LegalSection>

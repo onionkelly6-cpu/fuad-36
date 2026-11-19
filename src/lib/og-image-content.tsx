@@ -37,10 +37,10 @@ export function OgImageContent() {
             fontWeight: 700,
           }}
         >
-          Z
+          H
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <span style={{ fontSize: 30, fontWeight: 700, lineHeight: 1 }}>Zenith</span>
+          <span style={{ fontSize: 30, fontWeight: 700, lineHeight: 1 }}>Home</span>
           <span
             style={{
               fontSize: 14,
@@ -50,7 +50,7 @@ export function OgImageContent() {
               marginTop: 4,
             }}
           >
-            HOME HUB
+            HEAVEN
           </span>
         </div>
       </div>

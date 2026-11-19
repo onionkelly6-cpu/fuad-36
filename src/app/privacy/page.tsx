@@ -4,7 +4,7 @@ import { offices } from "@/lib/data/offices";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Zenith Home Hub collects, uses, and protects your information.",
+  description: "How Home Heaven collects, uses, and protects your information.",
 };
 
 export default function PrivacyPage() {
@@ -14,7 +14,7 @@ export default function PrivacyPage() {
     <LegalLayout title="Privacy Policy" updated="July 20, 2026">
       <LegalSection title="Overview">
         <p>
-          This policy explains what information Zenith Home Hub (&quot;we,&quot;
+          This policy explains what information Home Heaven (&quot;we,&quot;
           &quot;us&quot;) collects through this website, how we use it, and the choices you have.
           It applies only to this website, not to conversations, showings, or paperwork that
           happen outside it.
@@ -97,8 +97,8 @@ export default function PrivacyPage() {
         <p>
           {office.address}
           <br />
-          <a href={`mailto:${office.email}`} className="text-gold-ink underline hover:text-gold">
-            {office.email}
+          <a href={`tel:${office.phone.replace(/[^\d+]/g, "")}`} className="text-gold-ink underline hover:text-gold">
+            {office.phone}
           </a>
         </p>
       </LegalSection>

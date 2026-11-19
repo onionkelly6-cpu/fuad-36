@@ -10,7 +10,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Our Agents",
   description:
-    "Meet the Zenith Home Hub team, experienced local agents specializing in luxury homes, new construction, first-time buyers, commercial, and urban living.",
+    "Meet the Home Heaven team, experienced local agents specializing in luxury homes, new construction, first-time buyers, commercial, and urban living.",
 };
 
 const teamStats = [
@@ -64,7 +64,7 @@ export default function AgentsPage() {
             Agents who know the market
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            Every Zenith Home Hub agent specializes in a different corner of the market
+            Every Home Heaven agent specializes in a different corner of the market
             from waterfront estates to first-time starter homes. Find the right
             fit below.
           </p>

@@ -12,15 +12,15 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Zenith Home Hub has helped buyers and sellers across the region since 2011. Learn our story, our mission, and meet the team.",
+    "Home Heaven has helped buyers and sellers across the region since 2011. Learn our story, our mission, and meet the team.",
 };
 
 const timeline = [
   {
     year: "2011",
-    title: "Zenith Home Hub is founded",
+    title: "Home Heaven is founded",
     description:
-      "Three agents open a single storefront office in Crosby, betting that real estate could be done without pressure tactics.",
+      "Three agents open a single storefront office in Long Beach, betting that real estate could be done without pressure tactics.",
   },
   {
     year: "2014",
@@ -38,7 +38,7 @@ const timeline = [
     year: "2022",
     title: "Top-rated brokerage",
     description:
-      "Recognized as Crosby's top-rated brokerage in a regional buyers' survey for the third year running.",
+      "Recognized as Long Beach's top-rated brokerage in a regional buyers' survey for the third year running.",
   },
   {
     year: "2026",
@@ -54,7 +54,7 @@ export default function AboutPage() {
       <section className="relative flex min-h-[50vh] items-end overflow-hidden">
         <Image
           src={houseExteriors[9]}
-          alt="A Zenith Home Hub listing at dusk"
+          alt="A Home Heaven listing at dusk"
           fill
           priority
           sizes="100vw"
@@ -63,7 +63,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-navy/10" />
         <div className="container-site relative z-10 pb-16 pt-32">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">
-            About Zenith Home Hub
+            About Home Heaven
           </p>
           <h1 className="mt-4 max-w-2xl text-balance font-heading text-4xl font-semibold text-cream sm:text-5xl">
             Real estate, done the way it should be
@@ -76,7 +76,7 @@ export default function AboutPage() {
           <div className="relative aspect-4/5 overflow-hidden rounded-2xl">
             <Image
               src={aboutOfficeImage}
-              alt="Zenith Home Hub's Crosby office"
+              alt="Home Heaven's Long Beach office"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -91,8 +91,8 @@ export default function AboutPage() {
             </h2>
             <div className="mt-6 flex flex-col gap-4 text-muted-foreground">
               <p>
-                Zenith Home Hub started in 2011 with three agents and a single
-                storefront office in Crosby. They were tired of
+                Home Heaven started in 2011 with three agents and a single
+                storefront office in Long Beach. They were tired of
                 watching buyers get rushed through the biggest purchase of their
                 lives, so they built something slower and more honest instead.
               </p>
@@ -170,7 +170,7 @@ export default function AboutPage() {
                 Our Team
               </p>
               <h2 className="mt-3 font-heading text-3xl font-semibold text-navy sm:text-4xl">
-                The people behind Zenith Home Hub
+                The people behind Home Heaven
               </h2>
             </div>
             <Link
