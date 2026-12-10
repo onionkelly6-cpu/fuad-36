@@ -6,6 +6,7 @@ import { Search, X } from "lucide-react";
 import { properties } from "@/lib/data/properties";
 import { getAllAmenities, getPriceBounds, getSqftBounds } from "@/lib/data/properties";
 import type { Filters, SortOption, ViewMode } from "@/lib/filter-types";
+import { getStateName } from "@/lib/format";
 import type { PropertyType } from "@/lib/types";
 import { FilterSidebar } from "@/components/listings/filter-sidebar";
 import { ListingsToolbar } from "@/components/listings/listings-toolbar";
@@ -72,7 +73,7 @@ export function ListingsClient() {
     const result = properties.filter((property) => {
       if (
         q &&
-        !`${property.title} ${property.address.neighborhood} ${property.address.city} ${property.address.street}`
+        !`${property.title} ${property.address.neighborhood} ${property.address.city} ${property.address.street} ${property.address.state} ${getStateName(property.address.state)} ${property.amenities.join(" ")}`
           .toLowerCase()
           .includes(q)
       )

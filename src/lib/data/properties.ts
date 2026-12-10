@@ -6,6 +6,7 @@ import {
   land as landImg,
   commercial as comImg,
 } from "@/lib/data/images";
+import { regionalProperties } from "@/lib/data/regional-properties";
 
 export const properties: Property[] = [
   {
@@ -674,6 +675,7 @@ export const properties: Property[] = [
     isNew: true,
     createdAt: "2026-08-10",
   },
+  ...regionalProperties,
 ];
 
 export function getProperties(): Property[] {
